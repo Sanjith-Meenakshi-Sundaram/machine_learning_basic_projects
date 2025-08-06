@@ -1,0 +1,6 @@
+Name, Age , Gender , Score, Email
+John, 23, Male, 87, john@example.com
+Sara, , Female, 91, sara@example
+Mike, 30, Male, , mike@example.com
+, 25, Female, 78, lisa@example.com
+David, 21, Male, 85, david@example.com

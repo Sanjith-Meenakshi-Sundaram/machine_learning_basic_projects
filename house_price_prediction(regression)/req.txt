@@ -1,0 +1,6 @@
+ Tools Used:
+pandas (data handling)
+
+matplotlib / seaborn (visualization)
+
+scikit-learn (model building: LinearRegression, train_test_split, metrics)
